@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.6.0] - 2026-11-08
+
+### Changed
+
+- [Breaking] SSL certificate migration on a backend.
+- [Breaking] Temporarily disable support for Keychain on macOS due to excessive password prompts until codesigning is available. There is no migration path for apps that already used Keychain prior to this upgrade.
+- [Breaking] Store secrets in Secret Service on Linux instead of kernel keyutils, which lose them after a reboot. Requires a running Secret Service provider such as GNOME Keyring or KWallet. Secrets stored in keyutils are not migrated.
+
+
 ## [0.5.2] - 2026-10-27
 
 ### Changed
