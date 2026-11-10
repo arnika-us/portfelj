@@ -15,7 +15,7 @@
 <p align="center">
   <a href="https://portfelj.net/sl/">Spletna stran</a> ·
   <a href="https://portfelj.net/sl/get-the-app.html">Namestitev</a> ·
-  <a href="https://github.com/codebydre/portfelj/releases">Izdaje</a> ·
+  <a href="https://github.com/arnika-us/portfelj/releases">Izdaje</a> ·
   <a href="CHANGELOG.md">Dnevnik sprememb</a>
 </p>
 
@@ -63,9 +63,9 @@ portfelj edavki --tax-year 2026
 
 | Platforma | Ukaz |
 |---|---|
-| macOS | `brew install codebydre/portfelj/portfelj` |
-| Windows | Prenesite datoteko `.msi` z [Izdaj](https://github.com/codebydre/portfelj/releases) |
-| Ubuntu / Debian | Prenesite datoteko `.deb` z [Izdaj](https://github.com/codebydre/portfelj/releases) in zaženite `sudo dpkg -i portfelj_*.deb` |
+| macOS | `brew install arnika-us/portfelj/portfelj` |
+| Windows | Prenesite datoteko `.msi` z [Izdaj](https://github.com/arnika-us/portfelj/releases) |
+| Ubuntu / Debian | Prenesite datoteko `.deb` z [Izdaj](https://github.com/arnika-us/portfelj/releases) in zaženite `sudo dpkg -i portfelj_*.deb` |
 
 Podrobna navodila in preverjanje podpisa namestitvenih datotek najdete na [portfelj.net/sl/get-the-app](https://portfelj.net/sl/get-the-app.html).
 

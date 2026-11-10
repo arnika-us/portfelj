@@ -15,7 +15,7 @@
 <p align="center">
   <a href="https://portfelj.net">Website</a> ·
   <a href="https://portfelj.net/get-the-app.html">Install</a> ·
-  <a href="https://github.com/codebydre/portfelj/releases">Releases</a> ·
+  <a href="https://github.com/arnika-us/portfelj/releases">Releases</a> ·
   <a href="CHANGELOG.md">Changelog</a>
 </p>
 
@@ -63,9 +63,9 @@ portfelj edavki --tax-year 2026
 
 | Platform | Command |
 |---|---|
-| macOS | `brew install codebydre/portfelj/portfelj` |
-| Windows | Download the `.msi` from [Releases](https://github.com/codebydre/portfelj/releases) |
-| Ubuntu / Debian | Download the `.deb` from [Releases](https://github.com/codebydre/portfelj/releases), then `sudo dpkg -i portfelj_*.deb` |
+| macOS | `brew install arnika-us/portfelj/portfelj` |
+| Windows | Download the `.msi` from [Releases](https://github.com/arnika-us/portfelj/releases) |
+| Ubuntu / Debian | Download the `.deb` from [Releases](https://github.com/arnika-us/portfelj/releases), then `sudo dpkg -i portfelj_*.deb` |
 
 See [portfelj.net/get-the-app](https://portfelj.net/get-the-app.html) for step-by-step instructions and how to verify installer signatures.
 
