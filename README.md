@@ -5,7 +5,7 @@
 <h1 align="center">Portfelj</h1>
 
 <p align="center">
-  Portfolio analysis and eDavki tax returns for Interactive Brokers.
+  Inspect and convert Interactive Brokers flex reports.
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
 
 ---
 
-Portfelj turns your Interactive Brokers flex reports into a clear picture of your portfolio and ready-to-file eDavki forms. Use it from the terminal today, or from the desktop app once it ships.
+Portfelj is a tool for inspecting and converting Interactive Brokers flex reports. Browse and search every transaction in your reports, and convert them to XML forms compatible with eDavki (Doh-KDVP, Doh-Div, D-IFI) or CSV (coming soon). Use it from the terminal today, or from the desktop app once it ships.
 
 ## Desktop app — coming soon
 
@@ -30,7 +30,7 @@ Portfelj turns your Interactive Brokers flex reports into a clear picture of you
   <img src="assets/app-light.webp" alt="Portfelj desktop app">
 </picture>
 
-A native app for macOS, Windows and Linux built on the same engine as the CLI. Download flex reports, review your positions and export eDavki forms without opening a terminal.
+A native app for macOS, Windows and Linux built on the same engine as the CLI. Download and browse flex reports, review trades, dividends and corporate actions, and export XML files for eDavki without opening a terminal.
 
 > [!TIP]
 > Watch this repository (**Watch → Custom → Releases**) to get notified when the app is released.
@@ -46,18 +46,20 @@ portfelj flex web-service download 2026
 # View closing trades in 2026
 portfelj ledger --tax-year 2026
 
-# Generate eDavki forms
+# Convert to XML forms compatible with eDavki
 portfelj edavki --tax-year 2026
 ```
 
 ## Features
 
-- **eDavki forms** generated from IBKR flex reports
+- **Flex explorer** for searching securities and transactions in your reports
+- **Transaction ledger** with FIFO lot matching, in the trade currency or in euros
+- **eDavki XML export**: Doh-KDVP, Doh-Div and D-IFI forms compatible with eDavki
+- **CSV export** (coming soon)
 - **Direct flex download** from IBKR, no manual exports
 - **Corporate actions**: splits, reverse splits, mergers, spin-offs, issue changes, T-bill maturities
 - **Account transfers** between IB accounts, including IB branch migrations
 - **Migrating from another broker**: import transferred positions manually
-- **Flex explorer** for searching securities and transactions in your reports
 
 ## Install
 
@@ -72,7 +74,7 @@ See [portfelj.net/get-the-app](https://portfelj.net/get-the-app.html) for step-b
 ## Documentation
 
 - [Setting up flex reports](https://portfelj.net/flex-reports.html)
-- [Filing with eDavki](https://portfelj.net/edavki.html)
+- [Export](https://portfelj.net/edavki.html)
 - [Corporate actions](https://portfelj.net/corporate-actions.html)
 - [Transfers](https://portfelj.net/trade-transfers.html)
 - [Activation](https://portfelj.net/activate.html)
@@ -80,4 +82,4 @@ See [portfelj.net/get-the-app](https://portfelj.net/get-the-app.html) for step-b
 
 ## License
 
-Portfelj is proprietary software and requires activation. It's provided as is. Read the liability disclaimer shown on first run before relying on its output for your tax returns.
+Portfelj is proprietary software and requires activation. It's provided as is. Portfelj is merely a tool for converting the data in your reports. It is not tax or investment advice. Check all figures before you submit them, and read the liability disclaimer shown on first run.

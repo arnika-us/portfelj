@@ -5,7 +5,7 @@
 <h1 align="center">Portfelj</h1>
 
 <p align="center">
-  Orodje za analizo portfelja in priprava davčnih napovedi za eDavke za Interactive Brokers.
+  Pregledujte in pretvarjajte flex poročila Interactive Brokers.
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
 
 ---
 
-Portfelj iz flex poročil Interactive Brokers pripravi jasen pregled vašega portfelja in davčne napovedi, pripravljene za uvoz v eDavke. Že danes ga lahko uporabljate v terminalu, kmalu pa tudi kot namizno aplikacijo.
+Portfelj je orodje za pregledovanje in pretvorbo flex poročil Interactive Brokers. Pregledujte in iščite vse transakcije v svojih poročilih ter jih pretvorite v obrazce XML, združljive z eDavki (Doh-KDVP, Doh-Div, D-IFI), ali v CSV (kmalu na voljo). Že danes ga lahko uporabljate v terminalu, kmalu pa tudi kot namizno aplikacijo.
 
 ## Namizna aplikacija — kmalu
 
@@ -30,7 +30,7 @@ Portfelj iz flex poročil Interactive Brokers pripravi jasen pregled vašega por
   <img src="assets/app-light.webp" alt="Namizna aplikacija Portfelj">
 </picture>
 
-Namizna aplikacija za macOS, Windows in Linux, zgrajena na istem jedru kot orodje CLI. Prenesite flex poročila, preglejte svoje pozicije in izvozite davčne napovedi za eDavke brez uporabe terminala.
+Namizna aplikacija za macOS, Windows in Linux, zgrajena na istem jedru kot orodje CLI. Prenašajte in pregledujte flex poročila, preglejte posle, dividende in korporacijska dejanja ter izvozite datoteke XML za eDavke brez uporabe terminala.
 
 > [!TIP]
 > Spremljajte ta repozitorij (**Watch → Custom → Releases**) in GitHub vas bo obvestil, ko bo aplikacija izšla.
@@ -46,18 +46,20 @@ portfelj flex web-service download 2026
 # Pregled zaključnih poslov v letu 2026
 portfelj ledger --tax-year 2026
 
-# Priprava davčnih napovedi za eDavke
+# Pretvorba v obrazce XML, združljive z eDavki
 portfelj edavki --tax-year 2026
 ```
 
 ## Funkcionalnosti
 
-- **Davčne napovedi za eDavke**, pripravljene iz flex poročil IBKR
+- **Flex explorer** za iskanje vrednostnih papirjev in poslov v vaših poročilih
+- **Knjiga poslov** s povezovanjem po metodi FIFO, v valuti posla ali v evrih
+- **Izvoz XML za eDavke**: obrazci Doh-KDVP, Doh-Div in D-IFI, združljivi z eDavki
+- **Izvoz CSV** (kmalu na voljo)
 - **Neposreden prenos flex poročil** z IBKR, brez ročnega izvoza
 - **Korporacijska dejanja**: razcepitve in združitve delnic, prevzemi, odcepitve, spremembe izdaje, zapadlost zakladnih menic
 - **Prenosi med računi** IB, vključno s selitvami med podružnicami IB
 - **Prihajate od drugega borznega posrednika?** Ročno vnesite prenesene pozicije
-- **Flex explorer** za iskanje vrednostnih papirjev in poslov v vaših poročilih
 
 ## Namestitev
 
@@ -72,7 +74,7 @@ Podrobna navodila in preverjanje podpisa namestitvenih datotek najdete na [portf
 ## Dokumentacija
 
 - [Nastavitev flex poročil](https://portfelj.net/sl/flex-reports.html)
-- [Oddaja v eDavke](https://portfelj.net/sl/edavki.html)
+- [Izvoz](https://portfelj.net/sl/edavki.html)
 - [Korporacijska dejanja](https://portfelj.net/sl/corporate-actions.html)
 - [Prenosi](https://portfelj.net/sl/trade-transfers.html)
 - [Aktivacija aplikacije](https://portfelj.net/sl/activate.html)
@@ -80,4 +82,4 @@ Podrobna navodila in preverjanje podpisa namestitvenih datotek najdete na [portf
 
 ## Licenca
 
-Portfelj je lastniška programska oprema in zahteva aktivacijo. Na voljo je brez kakršnih koli jamstev. Preden se pri davčni napovedi zanesete na njegove izračune, preberite izjavo o omejitvi odgovornosti, prikazano ob prvem zagonu.
+Portfelj je lastniška programska oprema in zahteva aktivacijo. Na voljo je brez kakršnih koli jamstev. Portfelj je zgolj orodje za pretvorbo podatkov iz vaših poročil. To ni davčno ali naložbeno svetovanje. Pred oddajo preverite vse podatke in preberite izjavo o omejitvi odgovornosti, prikazano ob prvem zagonu.
