@@ -7,6 +7,24 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.6.1] - 2026-11-22
+
+### Changed
+
+- Rename CLI downloads to `portfelj_cli_<version>_…` (`portfelj-cli-<version>-…` for macOS), to tell them apart from the upcoming desktop app.
+- `portfelj software-update check` on macOS says to update with `brew upgrade portfelj` instead of listing downloads.
+
+### Removed
+
+- Stop attaching the macOS archives to releases. They're published with the Homebrew tap, install the CLI with `brew install arnika-us/portfelj/portfelj`.
+- [Breaking] Stop shipping the macOS pkg installer. Install the CLI with Homebrew instead. To remove a pkg install, delete `/usr/local/bin/portfelj` and the `portfelj` completions under `/usr/local/share`, then run `sudo pkgutil --forget net.portfelj.cli`.
+
+### Fixed
+
+- Make `portfelj software-update` only consider the CLI's own downloads, so that `upgrade` on Windows doesn't install the desktop app's MSI once releases include it.
+- List the Linux arm64 downloads in `portfelj software-update check`, which showed nothing on Linux arm64.
+
+
 ## [0.6.0] - 2026-11-08
 
 ### Changed
