@@ -7,6 +7,27 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.7.0] - 2026-11-25
+
+### Added
+
+- Add command to buy subscription via CLI: `portfelj activation buy`
+- Mask license key entry in CLI commands. `portfelj activation set` without `--key` prompts for key entry.
+- Add export to CSV. See `portfelj export csv -h` for more info.
+
+### Changed
+
+- [Breaking] Remove `--cinema-mode` and `--table-style` CLI options. Use `CINEMA_MODE=true` and the new `TABLE_STYLE=<style>` environment variables instead.
+
+### Removed
+
+- [Breaking] Stop shipping the Windows zip archive. Install the CLI with the MSI installer instead.
+
+### Fixed
+
+- Fix error message garbling the terminal when a CLI prompt is interrupted with Ctrl+C.
+
+
 ## [0.6.1] - 2026-11-22
 
 ### Changed
