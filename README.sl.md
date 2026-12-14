@@ -14,30 +14,27 @@
 
 <p align="center">
   <a href="https://portfelj.net/sl/">Spletna stran</a> ·
-  <a href="https://portfelj.net/sl/get-the-app.html">Namestitev</a> ·
+  <a href="https://portfelj.net/sl/download/app.html">Namestitev</a> ·
   <a href="https://github.com/arnika-us/portfelj/releases">Izdaje</a> ·
   <a href="CHANGELOG.md">Dnevnik sprememb</a>
 </p>
 
 ---
 
-Portfelj je orodje za pregledovanje in pretvorbo flex poročil Interactive Brokers. Pregledujte in iščite vse transakcije v svojih poročilih ter jih pretvorite v obrazce XML, združljive z eDavki (Doh-KDVP, Doh-Div, D-IFI), ali v CSV (kmalu na voljo). Že danes ga lahko uporabljate v terminalu, kmalu pa tudi kot namizno aplikacijo.
+Portfelj je orodje za pregledovanje in pretvorbo flex poročil Interactive Brokers. Pregledujte in iščite vse transakcije v svojih poročilih ter jih pretvorite v CSV ali v obrazce XML, združljive z eDavki (Doh-KDVP, Doh-Div, D-IFI). Uporabljate ga lahko kot namizno aplikacijo ali v terminalu.
 
-## Namizna aplikacija — kmalu
+## Namizna aplikacija
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/app-dark.webp">
   <img src="assets/app-light.webp" alt="Namizna aplikacija Portfelj">
 </picture>
 
-Namizna aplikacija za macOS, Windows in Linux, zgrajena na istem jedru kot orodje CLI. Prenašajte in pregledujte flex poročila, preglejte posle, dividende in korporacijska dejanja ter izvozite datoteke XML za eDavke brez uporabe terminala.
-
-> [!TIP]
-> Spremljajte ta repozitorij (**Watch → Custom → Releases**) in GitHub vas bo obvestil, ko bo aplikacija izšla.
+Namizna aplikacija za Windows in Linux, zgrajena na istem jedru kot orodje CLI. Podpora za macOS prihaja; na Macu za zdaj uporabite orodje CLI. Prenašajte in pregledujte flex poročila, preglejte posle, dividende in korporacijska dejanja ter izvozite podatke v CSV ali datoteke XML za eDavke brez uporabe terminala.
 
 ## Orodje CLI
 
-Na voljo že zdaj za Windows, macOS in Linux (x64 in ARM64).
+Za delo v terminalu in skripte. Na voljo za Windows, macOS in Linux (x64 in ARM64).
 
 ```sh
 # Prenos flex poročil neposredno z IBKR
@@ -45,6 +42,9 @@ portfelj flex web-service download 2026
 
 # Pregled zaključnih poslov v letu 2026
 portfelj ledger --tax-year 2026
+
+# Izvoz v CSV
+portfelj export csv -h
 
 # Pretvorba v obrazce XML, združljive z eDavki
 portfelj edavki --tax-year 2026
@@ -54,8 +54,8 @@ portfelj edavki --tax-year 2026
 
 - **Flex explorer** za iskanje vrednostnih papirjev in poslov v vaših poročilih
 - **Knjiga poslov** s povezovanjem po metodi FIFO, v valuti posla ali v evrih
+- **Izvoz CSV** za preglednice in druga orodja
 - **Izvoz XML za eDavke**: obrazci Doh-KDVP, Doh-Div in D-IFI, združljivi z eDavki
-- **Izvoz CSV** (kmalu na voljo)
 - **Neposreden prenos flex poročil** z IBKR, brez ročnega izvoza
 - **Korporacijska dejanja**: razcepitve in združitve delnic, prevzemi, odcepitve, spremembe izdaje, zapadlost zakladnih menic
 - **Prenosi med računi** IB, vključno s selitvami med podružnicami IB
@@ -63,18 +63,42 @@ portfelj edavki --tax-year 2026
 
 ## Namestitev
 
+### Namizna aplikacija
+
+| Platforma | Ukaz |
+|---|---|
+| macOS | Še ni na voljo. Uporabite orodje CLI |
+| Windows | Prenesite datoteko `portfelj_app_*.msi` z [Izdaj](https://github.com/arnika-us/portfelj/releases) |
+| Ubuntu / Debian | `sudo apt install portfelj-app` iz [repozitorija APT podjetja Arnika](#repozitorij-apt) |
+
+Podrobna navodila in preverjanje podpisa namestitvenih datotek najdete na [portfelj.net/sl/download/app](https://portfelj.net/sl/download/app.html).
+
+### Orodje CLI
+
 | Platforma | Ukaz |
 |---|---|
 | macOS | `brew install arnika-us/portfelj/portfelj` |
-| Windows | Prenesite datoteko `.msi` z [Izdaj](https://github.com/arnika-us/portfelj/releases) |
-| Ubuntu / Debian | Prenesite datoteko `.deb` z [Izdaj](https://github.com/arnika-us/portfelj/releases) in zaženite `sudo dpkg -i portfelj_*.deb` |
+| Windows | Prenesite datoteko `portfelj_cli_*.msi` z [Izdaj](https://github.com/arnika-us/portfelj/releases) |
+| Ubuntu / Debian | `sudo apt install portfelj` iz [repozitorija APT podjetja Arnika](#repozitorij-apt) |
 
-Podrobna navodila in preverjanje podpisa namestitvenih datotek najdete na [portfelj.net/sl/get-the-app](https://portfelj.net/sl/get-the-app.html).
+Podrobna navodila in preverjanje podpisa namestitvenih datotek najdete na [portfelj.net/sl/download/cli](https://portfelj.net/sl/download/cli.html).
+
+### Repozitorij APT
+
+Na Ubuntu 24.04, Debian 13 ali novejšem (x86_64 ali arm64) enkrat nastavite repozitorij APT podjetja Arnika na `apt.arnika.tech`:
+
+```sh
+curl -fsSLO https://apt.arnika.tech/arnika-archive-keyring.deb
+sudo dpkg -i arnika-archive-keyring.deb
+sudo apt update
+```
+
+Nato namestite namizno aplikacijo (`portfelj-app`), orodje CLI (`portfelj`) ali oboje. Posodobitve prejmete skupaj s preostankom sistema z ukazom `sudo apt upgrade`. Paketi `.deb` so na voljo tudi na strani [Izdaj](https://github.com/arnika-us/portfelj/releases).
 
 ## Dokumentacija
 
 - [Nastavitev flex poročil](https://portfelj.net/sl/flex-reports.html)
-- [Izvoz](https://portfelj.net/sl/edavki.html)
+- [Izvoz](https://portfelj.net/sl/export.html)
 - [Korporacijska dejanja](https://portfelj.net/sl/corporate-actions.html)
 - [Prenosi](https://portfelj.net/sl/trade-transfers.html)
 - [Aktivacija aplikacije](https://portfelj.net/sl/activate.html)
