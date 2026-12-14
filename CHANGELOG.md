@@ -7,6 +7,30 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.8.0] - 2026-12-14
+
+### Added
+
+- Desktop app for Linux and Windows: the `portfelj-app` package in the apt repository, `portfelj_app_<version>_…` deb downloads (amd64 and arm64), and MSI installers for x64 and arm64. The macOS app follows once it's signed and notarized.
+- Desktop app checks for updates when it starts and shows in the sidebar when one is available. Settings shows the release notes and checks again on request. On Windows it downloads the signed installer, verifies it and runs it.
+- `portfelj activation get --refresh` checks the license with the activation server, even if it was checked recently. A license key used on too many devices is only checked again this way, or by entering the key with `portfelj activation set`.
+
+### Changed
+
+- [Breaking] On Windows, the CLI is now called "Portfelj CLI" and installs to `C:\Program Files\Portfelj CLI`, because the desktop app installs to `C:\Program Files\Portfelj`. The installer moves the CLI and updates `PATH`. If your PowerShell profile loads completions from `C:\Program Files\Portfelj\portfelj.ps1`, change it to `C:\Program Files\Portfelj CLI\portfelj.ps1`.
+- Use shared HTTP connection pool for majority of network tasks.
+- The Windows installer downloaded by `portfelj software-update upgrade` and the desktop app is checked against the SHA-256 digest GitHub publishes for it.
+- `portfelj ledger --tax-year` now needs a license only for the current and previous tax year (and future years), going by the activation server’s clock. Older years and `ledger` without `--tax-year` work without a license. `export` and `edavki` still always need one.
+
+### Fixed
+
+- When the activation server can’t be reached, the cached activation is used if it’s still active and not expired. Before, the license counted as inactive once the cached check was more than 24 hours old. Rejections from the server, like an invalid key, still apply.
+- Network requests now time out, so a network that doesn’t pass traffic no longer hangs commands.
+- `portfelj software-update upgrade` no longer fails to start the installer when the download path contains a space.
+- `portfelj software-update upgrade` no longer cuts off the end of the downloaded installer, which then failed signature validation.
+- `portfelj activation buy` no longer says "You're all set!" when the entered license key isn't active, for example when it's used on too many devices. It shows the status and exits with an error.
+
+
 ## [0.7.0] - 2026-11-25
 
 ### Added
