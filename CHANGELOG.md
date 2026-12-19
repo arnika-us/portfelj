@@ -7,6 +7,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.9.0] - 2026-12-19
+
+### Added
+
+- Add forward split handling for stocks
+- Desktop app for macOS (Apple silicon and Intel) as a DMG on the GitHub releases page. It isn't notarized yet, so macOS blocks the first launch: open it with "Open Anyway" in System Settings → Privacy & Security.
+- On macOS, updates can be installed from the desktop app's Settings. When you choose to install one, the app downloads the DMG, verifies it and restarts as the new version.
+
+### Changed
+
+- The macOS command line tool is signed with the same certificate as the desktop app.
+
+
 ## [0.8.0] - 2026-12-14
 
 ### Added
