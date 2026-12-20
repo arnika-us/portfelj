@@ -30,7 +30,7 @@ Portfelj je orodje za pregledovanje in pretvorbo flex poročil Interactive Broke
   <img src="assets/app-light.webp" alt="Namizna aplikacija Portfelj">
 </picture>
 
-Namizna aplikacija za Windows in Linux, zgrajena na istem jedru kot orodje CLI. Podpora za macOS prihaja; na Macu za zdaj uporabite orodje CLI. Prenašajte in pregledujte flex poročila, preglejte posle, dividende in korporacijska dejanja ter izvozite podatke v CSV ali datoteke XML za eDavke brez uporabe terminala.
+Namizna aplikacija za macOS, Windows in Linux, zgrajena na istem jedru kot orodje CLI. Prenašajte in pregledujte flex poročila, preglejte posle, dividende in korporacijska dejanja ter izvozite podatke v CSV ali datoteke XML za eDavke brez uporabe terminala.
 
 ## Orodje CLI
 
@@ -67,11 +67,14 @@ portfelj edavki --tax-year 2026
 
 | Platforma | Ukaz |
 |---|---|
-| macOS | Še ni na voljo. Uporabite orodje CLI |
+| macOS | Prenesite datoteko `portfelj_app_*_macos_universal.dmg` z [Izdaj](https://github.com/arnika-us/portfelj/releases) in povlecite Portfelj v mapo Aplikacije |
 | Windows | Prenesite datoteko `portfelj_app_*.msi` z [Izdaj](https://github.com/arnika-us/portfelj/releases) |
 | Ubuntu / Debian | `sudo apt install portfelj-app` iz [repozitorija APT podjetja Arnika](#repozitorij-apt) |
 
 Podrobna navodila in preverjanje podpisa namestitvenih datotek najdete na [portfelj.net/sl/download/app](https://portfelj.net/sl/download/app.html).
+
+> [!NOTE]
+> Aplikacija za macOS še ni notarizirana pri Applu, zato macOS prepreči prvi zagon. Ko [preverite pristnost aplikacije](https://portfelj.net/sl/download/app.html), odprite Sistemske nastavitve → Zasebnost in varnost (System Settings → Privacy & Security) in ob sporočilu o aplikaciji Portfelj kliknite **Vseeno odpri** (**Open Anyway**).
 
 ### Orodje CLI
 

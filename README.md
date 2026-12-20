@@ -30,7 +30,7 @@ Portfelj is a tool for inspecting and converting Interactive Brokers flex report
   <img src="assets/app-light.webp" alt="Portfelj desktop app">
 </picture>
 
-A native app for Windows and Linux built on the same engine as the CLI. macOS support is coming; on a Mac, use the command line tool for now. Download and browse flex reports, review trades, dividends and corporate actions, and export to CSV or XML files for eDavki without opening a terminal.
+A native app for macOS, Windows and Linux built on the same engine as the CLI. Download and browse flex reports, review trades, dividends and corporate actions, and export to CSV or XML files for eDavki without opening a terminal.
 
 ## Command line tool
 
@@ -67,11 +67,14 @@ portfelj edavki --tax-year 2026
 
 | Platform | Command |
 |---|---|
-| macOS | Not available yet. Use the command line tool |
+| macOS | Download the `portfelj_app_*_macos_universal.dmg` from [Releases](https://github.com/arnika-us/portfelj/releases) and drag Portfelj to Applications |
 | Windows | Download the `portfelj_app_*.msi` from [Releases](https://github.com/arnika-us/portfelj/releases) |
 | Ubuntu / Debian | `sudo apt install portfelj-app` from the [Arnika APT repository](#apt-repository) |
 
 See [portfelj.net/download/app](https://portfelj.net/download/app.html) for step-by-step instructions and how to verify installer signatures.
+
+> [!NOTE]
+> The macOS app isn't notarized by Apple yet, so macOS blocks the first launch. After [verifying the app](https://portfelj.net/download/app.html), open System Settings → Privacy & Security and click **Open Anyway** next to the message about Portfelj.
 
 ### Command line tool
 
