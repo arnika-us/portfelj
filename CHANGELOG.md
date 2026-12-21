@@ -7,6 +7,30 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.10.0] - 2026-12-21
+
+### Added
+
+- Add subscribable rights issue handling
+- Add handling for securities delisted as worthless
+- Show symbols a security was previously known by in the desktop app and `portfelj ledger`
+- `portfelj ledger --symbol` also matches previous symbols
+- Desktop app search supports `^ab`, `ab$`, `^ab$` and `~ab`, as in the CLI
+
+### Changed
+
+- Leave lapsed rights and other zero-value securities out of Doh-KDVP, Doh-IFI and the CSV trade export
+- Rename trade columns "Quantity" and "Balance" to "Change" and "Quantity", including in the CSV trade export
+- Desktop app search matches the start of words in names and lists exact symbol matches first
+- Security details in the desktop app can be selected and copied as text, replacing the copy buttons for ISIN and contract ID
+- Trade transfers fill in the account ID when all flex reports belong to one account, and keep the picked security if adding fails
+- Use the system proxy settings on macOS and Windows
+
+### Fixed
+
+- Fix online security lookup for trade transfers and `portfelj ib-contract`
+
+
 ## [0.9.0] - 2026-12-19
 
 ### Added
