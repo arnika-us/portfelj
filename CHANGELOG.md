@@ -7,6 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.11.0] - 2026-12-26
+
+### Added
+
+- Realized P/L screen in the desktop app, with cost basis, proceeds and commission of positions closed in a year
+- Show realized profit and loss in `portfelj ledger --tax-year`
+- Show commissions with `portfelj ledger --commission` and the "Show commissions" view option in the desktop app
+
+### Changed
+
+- Desktop app remembers view options between launches
+- Positions list keeps the selected position and scroll position when switching screens
+
+
 ## [0.10.0] - 2026-12-21
 
 ### Added
