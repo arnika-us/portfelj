@@ -67,14 +67,11 @@ portfelj edavki --tax-year 2026
 
 | Platform | Command |
 |---|---|
-| macOS | Download the `portfelj_app_*_macos_universal.dmg` from [Releases](https://github.com/arnika-us/portfelj/releases) and drag Portfelj to Applications |
+| macOS | `brew install --cask arnika-us/portfelj/portfelj-app`, or download the `portfelj_app_*_macos_universal.dmg` from [Releases](https://github.com/arnika-us/portfelj/releases) and drag Portfelj to Applications |
 | Windows | Download the `portfelj_app_*.msi` from [Releases](https://github.com/arnika-us/portfelj/releases) |
 | Ubuntu / Debian | `sudo apt install portfelj-app` from the [Arnika APT repository](#apt-repository) |
 
 See [portfelj.net/download/app](https://portfelj.net/download/app.html) for step-by-step instructions and how to verify installer signatures.
-
-> [!NOTE]
-> The macOS app isn't notarized by Apple yet, so macOS blocks the first launch. After [verifying the app](https://portfelj.net/download/app.html), open System Settings → Privacy & Security and click **Open Anyway** next to the message about Portfelj.
 
 ### Command line tool
 

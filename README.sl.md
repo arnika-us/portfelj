@@ -67,14 +67,11 @@ portfelj edavki --tax-year 2026
 
 | Platforma | Ukaz |
 |---|---|
-| macOS | Prenesite datoteko `portfelj_app_*_macos_universal.dmg` z [Izdaj](https://github.com/arnika-us/portfelj/releases) in povlecite Portfelj v mapo Aplikacije |
+| macOS | `brew install --cask arnika-us/portfelj/portfelj-app` ali prenesite datoteko `portfelj_app_*_macos_universal.dmg` z [Izdaj](https://github.com/arnika-us/portfelj/releases) in povlecite Portfelj v mapo Aplikacije |
 | Windows | Prenesite datoteko `portfelj_app_*.msi` z [Izdaj](https://github.com/arnika-us/portfelj/releases) |
 | Ubuntu / Debian | `sudo apt install portfelj-app` iz [repozitorija APT podjetja Arnika](#repozitorij-apt) |
 
 Podrobna navodila in preverjanje podpisa namestitvenih datotek najdete na [portfelj.net/sl/download/app](https://portfelj.net/sl/download/app.html).
-
-> [!NOTE]
-> Aplikacija za macOS še ni notarizirana pri Applu, zato macOS prepreči prvi zagon. Ko [preverite pristnost aplikacije](https://portfelj.net/sl/download/app.html), odprite Sistemske nastavitve → Zasebnost in varnost (System Settings → Privacy & Security) in ob sporočilu o aplikaciji Portfelj kliknite **Vseeno odpri** (**Open Anyway**).
 
 ### Orodje CLI
 
