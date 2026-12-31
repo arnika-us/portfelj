@@ -7,6 +7,24 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.12.0] - 2026-12-31
+
+### Added
+
+- Add commission to the CSV trade export
+- Add homebrew cask for the Portfelj GUI app
+
+### Changed
+
+- [Breaking] Sign the macOS desktop app and command line tool with an Apple Developer ID and notarize them. Desktop app 0.11.0 and older can't update to this version, install it from the DMG once.
+- [Breaking] Require macOS 10.15 or later
+- Move sensitive data such as Flex Web Service credentials to Keychain, shared by the desktop app and command line tool
+
+### Fixed
+
+- Fix parsing of flex reports with transfers from other brokers or transfer lots
+
+
 ## [0.11.0] - 2026-12-26
 
 ### Added
